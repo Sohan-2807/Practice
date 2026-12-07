@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Sohan-2807/Practice/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/Sohan-2807/Practice/tree/master/0013-roman-to-integer) |
 | [0202-happy-number](https://github.com/Sohan-2807/Practice/tree/master/0202-happy-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Sohan-2807/Practice/tree/master/0349-intersection-of-two-arrays) |
 | [1512-number-of-good-pairs](https://github.com/Sohan-2807/Practice/tree/master/1512-number-of-good-pairs) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Sohan-2807/Practice/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Sohan-2807/Practice/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/Sohan-2807/Practice/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/Sohan-2807/Practice/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/Sohan-2807/Practice/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/Sohan-2807/Practice/tree/master/0066-plus-one) |
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/Sohan-2807/Practice/tree/master/0008-string-to-integer-atoi) |
 | [0010-regular-expression-matching](https://github.com/Sohan-2807/Practice/tree/master/0010-regular-expression-matching) |
+| [0013-roman-to-integer](https://github.com/Sohan-2807/Practice/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/Sohan-2807/Practice/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Sohan-2807/Practice/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/Sohan-2807/Practice/tree/master/0058-length-of-last-word) |
